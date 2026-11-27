@@ -25,7 +25,7 @@ Build the PDF with `tectonic clock-array-ramsey-readout.tex`, or run `pdflatex` 
 
 ## Formal proof coverage
 
-This version contains the partial-trace derivation and numerical checks. A formal Lean proof for the unconditioned tagged-clock state is in preparation.
+Lean checks the finite-dimensional partial trace for a tagged clock and any finite set of normalized spectator sites. The proof also derives the surviving source coherence. Port-conditioned parity, the continuous-position extension and numerical geometry estimates have separate analytic and numerical support. [Theorems, assumptions and build instructions](lean/README.md)
 
 ## Contributions and review
 
