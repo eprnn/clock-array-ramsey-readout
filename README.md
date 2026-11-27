@@ -4,6 +4,7 @@ A technical Comment by **Erno Pirinen** on the nuclear-clock interferometry prop
 
 In the proposal's stationary-source, independent-clock model, tracing out the source leaves each specified clock in an equal mixture of its own two branch states. Adding spectator clocks at fixed local dynamics leaves this state unchanged. The particle fringe retains the product of all branch overlaps. Under calibrated, lossless Ramsey readout, the parity of the full array's dark count follows the same product. The nearest clock's ideal contrast loss at the quoted hold is about $6.61\times10^{-20}$. These are model predictions for specified observables.
 
+- [Preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readout)
 - [Comment PDF](clock-array-ramsey-readout.pdf)
 - [LaTeX source](clock-array-ramsey-readout.tex)
 - [Supplementary derivations](supplement/PROOFS.md)
