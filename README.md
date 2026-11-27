@@ -25,7 +25,7 @@ Build the PDF with `tectonic clock-array-ramsey-readout.tex`, or run `pdflatex` 
 
 ## Formal proof coverage
 
-Lean checks the finite-dimensional partial trace for a tagged clock and any finite set of normalized spectator sites. The proof also derives the surviving source coherence. Port-conditioned parity, the continuous-position extension and numerical geometry estimates have separate analytic and numerical support. [Theorems, assumptions and build instructions](lean/README.md)
+Lean checks the reduced state of a tagged clock with any finite set of normalized spectators. It also checks the joint distribution of the source port and the dark-clock count for a lossless, phase-aligned Ramsey measurement. The proof covers both port probabilities, the parity moment, and the tagged dark outcome for an arbitrary source analyzer phase. It counts every preparation and specifies when conditioning on a port is defined. The continuous-position extension and numerical geometry estimates have separate analytic and numerical support. [Theorems, assumptions and build instructions](lean/README.md)
 
 ## Contributions and review
 

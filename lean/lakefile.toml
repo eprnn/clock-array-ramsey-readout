@@ -1,6 +1,6 @@
 name = "clockArrayPartialTrace"
 version = "0.1.0"
-defaultTargets = ["ClockArray"]
+defaultTargets = ["ClockArray", "RamseyParity", "ClockPorts", "ClockBranchRead", "ClockTagged"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,15 @@ rev = "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
 
 [[lean_lib]]
 name = "ClockArray"
+
+[[lean_lib]]
+name = "RamseyParity"
+
+[[lean_lib]]
+name = "ClockPorts"
+
+[[lean_lib]]
+name = "ClockBranchRead"
+
+[[lean_lib]]
+name = "ClockTagged"
