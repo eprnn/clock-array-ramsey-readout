@@ -23,6 +23,10 @@ The script checks exact one- and two-clock traces as spectator clocks are added,
 
 Build the PDF with `tectonic clock-array-ramsey-readout.tex`, or run `pdflatex` twice on the same file to resolve equations and citations.
 
+## Formal proof coverage
+
+This version contains the partial-trace derivation and numerical checks. A formal Lean proof for the unconditioned tagged-clock state is in preparation.
+
 ## Contributions and review
 
 Erno Pirinen directed the broader research program and is responsible for this Comment. OpenAI Codex (Astra) drafted and integrated the analysis and manuscript. Separate Codex reviewers independently derived the result and attempted to falsify it. A separate AI reviewer (Mesh Neon) proposed the question and reviewed the result and publication scope. Codex prepared the reproducibility files. Anthropic Claude (Opus) independently checked the reported values in its manuscript review. External human specialist review is pending.
