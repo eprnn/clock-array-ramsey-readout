@@ -1,9 +1,5 @@
-\documentclass[11pt]{article}
-\usepackage[a4paper,top=22mm,bottom=22mm,left=24mm,right=24mm]{geometry}
-\usepackage{amsmath,amssymb}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage[hidelinks]{hyperref}
+\documentclass[a4paper,11pt]{article}
+\usepackage{research-paper}
 \hypersetup{pdftitle={Which observable acquires the collective clock-array timescale?},
   pdfauthor={Erno Pirinen},
   pdfsubject={Comment on arXiv:2611.08313v1},
@@ -12,31 +8,31 @@
 \newcommand{\bra}[1]{\langle #1\rvert}
 \DeclareMathOperator{\Tr}{Tr}
 \newcommand{\proposal}[1]{\href{https://arxiv.org/html/2611.08313v1}{#1}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt plus 1pt minus 1pt}
-\raggedbottom
+\newcommand{\replay}[1]{\href{https://github.com/eprnn/clock-array-ramsey-readout/tree/3e627b950fb552dcbe84555008536f4638adafb8}{#1}}
 \begin{document}
-\begin{center}
-{\Large\bfseries Which observable acquires the collective\\[2pt]
-clock-array timescale?\par}
-\vspace{6pt}
-{\normalsize Erno Pirinen\par}
-\vspace{4pt}
-{\small Comment on \proposal{arXiv:2611.08313v1}}
-\end{center}
+\ResearchTitle{Which observable acquires the collective\\clock-array timescale?}
+  {Comment on \proposal{arXiv:2611.08313v1}}{Erno Pirinen}{30 November 2026}
 
-Tobar, Aspelmeyer and Zych propose to recombine a delocalized mass after its
-gravitational interaction with a crystal of nuclear clocks. We consider
-their product-branch model with stationary source positions, initially
-independent clocks and no direct clock--clock coupling during the hold.
-Their finite-crystal estimate assigns a
-collective decoherence time to the mass and to each individual nucleus. The
-distinction turns on what is recorded. The particle fringe compares two
-states of the entire crystal. A tagged nucleus, averaged over particle
-outcomes, samples only its own two branch states. This Comment derives the distinct reduced states and gives a midpoint
-Ramsey readout whose count parity follows the collective scale. The joint
-particle-port and clock-count record can test that predicted
-correlation. [\proposal{Eqs.~(8)--(9) and (18)--(24)} of Ref.~\cite{Tobar}.]
+\begin{abstract}
+In Tobar, Aspelmeyer and Zych's stationary product-branch model, the
+particle fringe retains the
+collective overlap of the two crystal states. The unconditioned state of
+a tagged nucleus depends only on its own two branch states. In calibrated
+midpoint Ramsey readout, the parity of the full array's dark count also
+follows the collective overlap. The particle-port and clock-count record
+can test that predicted correlation.
+\end{abstract}
+
+\section*{Introduction}
+
+Tobar, Aspelmeyer and Zych propose recombining a delocalized mass after it
+interacts gravitationally with a crystal of nuclear clocks. Their
+\proposal{Eqs.~(23)--(24)} assign the collective dephasing scale to a
+single clock after tracing out the particle motion and the other
+$N-1$ clocks~\cite{Tobar}. We examine this claim for stationary source
+paths, initially independent clocks and no direct clock--clock coupling
+during the hold. The proposal's Appendix E uses a separate entangled
+preparation and collective decoding.
 
 \section*{Taking the particle trace}
 During the hold, take the source positions $L,R$ to be orthogonal and
@@ -62,8 +58,10 @@ The particle fringe visibility is $|\Tr C_S|=|\prod_jg_j|$. Tracing the
 particle instead gives $\rho_S=(A_L+A_R)/2$. Every discarded site in a
 diagonal block contributes $\Tr T_j^{bb}=1$. Thus adding spectators at
 fixed local dynamics changes no matrix element of the tagged state, even
-with unequal distances and branch-dependent local motion. The unconditioned single-clock kernel in Eq.~(23) would require a
-separate source of spectator dependence.
+with unequal distances and branch-dependent local motion. The spectator
+overlap product enters only the off-diagonal path block. It therefore
+drops out of the unconditioned single-clock kernel targeted by
+Eq.~(23) of the proposal.
 \proposal{[Proposal, Eqs.~(14), (18), (23)--(24) and Appendix C.]}
 
 The same trace works for a static Gaussian source. For amplitude $f(x)$ in
@@ -83,11 +81,10 @@ couplings also arise in the clock model of Beyer et al.
 \cite{BlumeKohout,CastroRuiz,Beyer}
 
 
-\newpage
 \section*{Keeping the particle port}
 Let $s=\pm1$ label the measured particle state
-$(\ket{L}+s e^{i\phi}\ket{R})/\sqrt{2}$. Both ports occur in the
-proposed recombination. From Eq.~\eqref{eq:blocks} their subnormalized
+$(\ket{L}+s e^{i\phi}\ket{R})/\sqrt{2}$. The proposed recombination
+defines both port outcomes. From Eq.~\eqref{eq:blocks} their subnormalized
 clock states $B_s$ and occurrence probabilities $p_s$ are
 \begin{align}
  B_s&=\tfrac14\left[A_L+A_R+s(e^{i\phi}C_S+e^{-i\phi}C_S^\dagger)\right],
@@ -100,6 +97,23 @@ preparation. Dividing by $p_s>0$ gives the probability among events at that
 port. Summing the two joint probabilities gives $\Tr(E\rho_S)$.
 This weighting matters even when the conditional clock states differ
 substantially. \proposal{[Recombination protocol following Eq.~(18).]}
+Figure~\ref{fig:reads} summarizes the two reductions.
+
+\begin{figure}[!ht]
+\centering
+\setlength{\fboxsep}{6pt}
+\begin{tabular}{@{}c@{\hspace{12pt}}l@{}}
+\fbox{\shortstack{Source paths $L,R$\\and clock array}} &
+\begin{tabular}{@{}c@{\hspace{10pt}}l@{}}
+$\longrightarrow$ & \textbf{Average over both ports} \quad $\rho_S=(A_L+A_R)/2$ \\
+ & Each discarded clock contributes unit trace. \\[4pt]
+$\longrightarrow$ & \textbf{Keep port $s$} \quad $B_s$ depends on $C_S$ \\
+ & Discarded clocks contribute their branch overlaps.
+\end{tabular}
+\end{tabular}
+\caption{Two readouts of the same source and clock state.}
+\label{fig:reads}
+\end{figure}
 
 In the deep-trap redshift limit, choose the local midpoint of the two
 Ramsey phases as the bright axis. The two branch angles are then $\pm a_j$,
@@ -115,9 +129,9 @@ state, is $d_i=(1-c_i)/2$. The joint measurement gives
  \label{eq:tag}
 \end{equation}
 
-As a readout extension, at $\phi=0$, measuring every nucleus at its
-midpoint recovers the particle
-port from the parity of the total number $k$ of dark outcomes. For each
+At $\phi=0$, recording every nucleus in its midpoint basis gives the
+particle port from the parity of the total number $k$ of dark outcomes.
+This identity uses the complete bright-or-dark record. For each
 bright result the two branch amplitudes agree. Each dark result reverses
 their relative sign. Their sum at the recombiner therefore selects
 $s=(-1)^k$. Averaged over ports the dark bits are independent with
@@ -144,9 +158,13 @@ additional bases can test coherences outside this set.
 
 \newpage
 \section*{Scandium scales for the two reads}
-Use the proposal's $M=2.18\times10^{-8}\,\mathrm{kg}$,
+Use the parameters quoted below \proposal{Eq.~(8)} of the proposal,
+$M=2.18\times10^{-8}\,\mathrm{kg}$,
 $\omega_c=1.82\times10^{19}\,\mathrm{s}^{-1}$,
 $D=450\,\mu\mathrm{m}$ and $\Delta x=0.1\,\mu\mathrm{m}$.
+Converting Liu et al.'s $12.389$-keV resonance via $E/\hbar$ gives
+$1.88\times10^{19}\,\mathrm{s}^{-1}$~\cite{Liu}. The examples below
+retain the proposal's input.
 For the nearest on-axis nucleus, the two source distances are $D$ and
 $D+\Delta x$. Its half-differential phase rate is
 \[
@@ -205,28 +223,39 @@ collective timescale appears in particle interference and, in the aligned
 measurement, in clock-count parity. The unconditioned contrast of a
 specified nucleus follows its own differential redshift.
 
-\newpage
-\section*{Reproduction and review}
-The accompanying supplement reproduces the exact Born probabilities,
-cube integration, finite-lattice enclosure and interrogation estimates
-with Python. The proof supplement gives the analytic enclosure used in
-the finite lattice calculation. Code and instructions accompany the
-Comment at \href{https://github.com/eprnn/clock-array-ramsey-readout\#reproduce-the-results}{github.com/eprnn/clock-array-ramsey-readout}.
-The calculations concern the idealized model and the stated
-measurement settings.
+\section*{Reproducibility}
+From the unpacked companion archive, run
+\emph{python -B supplement/reproduce.py} in the environment specified
+in its README and compare with the included expected output.
+The replay checks the Born probabilities with exact arithmetic and
+recomputes the cube integration, the finite-lattice enclosure and the
+interrogation estimates. The
+\replay{pinned Python and Lean sources} also remain available.
+Lean checks the finite-basis trace and port/parity laws. The continuous
+trace, geometric enclosure and lifetime calculation have separate
+analytic and numerical support.
 
-\textbf{Author and AI contributions.}
+\newpage
+\ResearchDisclosure
+
 Erno Pirinen directed the broader research program and is responsible for
-this Comment. OpenAI Codex (Astra) drafted and integrated the analysis and
-manuscript. Two separate Codex reviews independently derived and attempted
-to falsify the result. A separate AI reviewer (Mesh Neon) proposed the
-question and reviewed the result and publication scope. Codex prepared the
-reproducibility files. Anthropic Claude (Opus) independently checked
-the reported values in its manuscript review. External human specialist
-review is pending.
+this Comment.
+
+OpenAI Codex (Astra) drafted and integrated the analysis and
+manuscript and prepared the reproducibility files. Separate Codex reviews
+independently derived and attempted to falsify the result. An AI reviewer
+(Neon) proposed the question and reviewed the result and its publication
+scope. Anthropic Claude (Opus) independently checked reported values.
+
+Verification included independent AI derivations, exact arithmetic for
+the Born probabilities, numerical replay of the scale estimates and Lean
+checks of the finite-basis trace and port/parity laws. Codex assisted with
+LaTeX formatting for this revision. This edition has
+not undergone external peer review.
 
 
 \begin{thebibliography}{9}
+\raggedright
 \setlength{\itemsep}{2pt}
 \bibitem{Tobar}
 G. Tobar, M. Aspelmeyer and M. Zych,
