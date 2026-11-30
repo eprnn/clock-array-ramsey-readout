@@ -7,6 +7,7 @@ authors:
 version: "2.0.1"
 date-released: "2026-11-30"
 url: "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1"
+doi: "10.5281/zenodo.24695930"
 preferred-citation:
   type: unpublished
   title: "Which observable acquires the collective clock-array timescale? Comment on arXiv:2611.08313v1"
@@ -16,3 +17,4 @@ preferred-citation:
   version: "2.0.1"
   year: 2026
   url: "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1"
+  doi: "10.5281/zenodo.24695930"
