@@ -1,5 +1,7 @@
 # Which observable acquires the collective clock-array timescale?
 
+**30 November 2026 edition (v2.0.0).** [Read the revised PDF](editions/v2.0.0/clock-array-ramsey-readout.pdf) or [reproduce it from source](editions/v2.0.0/README.md). The earlier edition and its checks are described below.
+
 A technical Comment by **Erno Pirinen** on the nuclear-clock interferometry proposal by Germain Tobar, Markus Aspelmeyer and Magdalena Zych. [Original proposal, arXiv:2611.08313v1](https://arxiv.org/html/2611.08313v1)
 
 In the proposal's stationary-source, independent-clock model, tracing out the source leaves each specified clock in an equal mixture of its own two branch states. Adding spectator clocks at fixed local dynamics leaves this state unchanged. The particle fringe retains the product of all branch overlaps. Under calibrated, lossless Ramsey readout, the parity of the full array's dark count follows the same product. The nearest clock's ideal contrast loss at the quoted hold is about $6.61\times10^{-20}$. These are model predictions for specified observables.

@@ -1,0 +1,29 @@
+Born probabilities and partial traces
+1 clocks, tagged dark = 25/169, visibility = 119/169
+  port +1: probability 144/169, dark | port 0
+  port -1: probability 25/169, dark | port 1
+2 clocks, tagged dark = 25/169, visibility = 833/4225
+  port +1: probability 2529/4225, dark | port 25/281
+  port -1: probability 1696/4225, dark | port 25/106
+3 clocks, tagged dark = 25/169, visibility = 438991/2640625
+  port +1: probability 1539808/2640625, dark | port 9325/96238
+  port -1: probability 1100817/2640625, dark | port 26825/122313
+Complex local-motion wavefunctions: source, one-/two-clock traces and both ports passed.
+Equatorial analyzer equivalence: 2240 joint cells; max error 5.55e-17.
+
+Scandium scales
+Face half-differential angular rate: 7.27345367295e-17 rad/s
+Face loss at the quoted hold: 6.61289104157e-20
+Face dark probability: 3.30644552078e-20
+Formal first half contrast: 1.43975283034e+16 s
+Ratio to the quoted hold: 2879505660.68
+Cube side: 13.572088083 mm
+Continuum cube visibility: 0.698308816269
+Continuum cube mean dark count: 0.179546921939
+Port +1: P = 0.849154408135, P(dark, port) = 4.98762731553e-21, P(dark | port) = 5.87364002089e-21
+Port -1: P = 0.150845591865, P(dark, port) = 2.80768278923e-20, P(dark | port) = 1.86129588178e-19
+Port-weighted tagged dark probability: 3.30644552078e-20
+Finite rectangular array visibility enclosure: 0.696383675425 to 0.699356272978
+At one lifetime, lossless cube mean count: 1.51968514729e-15
+Independent preparations for a 95% chance of at least one count, ideal lower bound: 1.97128482758e+15
+At one lifetime, lifetime-only coherence: 0.606530659713, zero-gravity dark background per nucleus: 0.196734670144
