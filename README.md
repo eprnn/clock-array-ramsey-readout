@@ -12,6 +12,10 @@ A technical Comment by **Erno Pirinen** on the nuclear-clock interferometry prop
 
 In the proposal's stationary-source, independent-clock model, tracing out the source leaves each specified clock in an equal mixture of its own two branch states. Adding spectator clocks at fixed local dynamics leaves this state unchanged. The particle fringe retains the product of all branch overlaps. Under calibrated, lossless Ramsey readout, the parity of the full array's dark count follows the same product. The nearest clock's ideal contrast loss at the quoted hold is about $6.61\times10^{-20}$. These are model predictions for specified observables.
 
+![Two-panel comic strip titled "Alice, Bob & Friends: Clock-Array Ramsey Readout": Panel 1 (SINGLE CLOCK) shows CLOCK 1 beside two SPECTATOR CLOCKS and a monitor reading Clock 1 loss approx 6.61 x 10^-20 while Referee #2 asks whether spectator clocks speed up a single clock's decay and Bob replies that tracing out the source leaves each single clock's local state unchanged; Panel 2 (FULL-ARRAY PARITY) shows all clocks cabled to a monitor reading FULL-ARRAY PARITY = Product of all branch overlaps alongside Alice, Peggy, and Victor (holding a certified checkmark clipboard) explaining that the collective product lives in the particle fringe and full-array dark-count parity.](comic/clock-array-ramsey-readout.png)
+
+*AI-generated illustration of the result (not part of the paper) — see [Edition v2.0.1](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1) and [Zenodo](https://doi.org/10.5281/zenodo.24695930).*
+
 - [Preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.clock-array-ramsey-readoutv3)
 - [Comment PDF](clock-array-ramsey-readout.pdf)
 - [LaTeX source](clock-array-ramsey-readout.tex)
