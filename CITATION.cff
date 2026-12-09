@@ -4,6 +4,7 @@ title: "Which observable acquires the collective clock-array timescale? Comment 
 authors:
   - family-names: Pirinen
     given-names: Erno
+    orcid: "https://orcid.org/0009-0006-7538-4661"
 version: "2.0.1"
 date-released: "2026-11-30"
 url: "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1"
@@ -14,6 +15,7 @@ preferred-citation:
   authors:
     - family-names: Pirinen
       given-names: Erno
+      orcid: "https://orcid.org/0009-0006-7538-4661"
   version: "2.0.1"
   year: 2026
   url: "https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.1"
