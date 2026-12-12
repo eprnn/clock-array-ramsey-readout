@@ -6,7 +6,7 @@ This preprint updates the layout, AI contributions and verification statement. I
 
 **Which observable acquires the collective clock-array timescale? Comment on arXiv:2611.08313v1** · v2.0.2
 
-[PDF](editions/v2.0.2/clock-array-ramsey-readout.pdf) · [Source](editions/v2.0.2/paper-source.zip) · [Changes](editions/v2.0.2/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.2) · [Paper page](https://ernopirinen.com/research/clock-array-ramsey-readout/)
+[PDF](editions/v2.0.2/clock-array-ramsey-readout.pdf) · [Source](editions/v2.0.2/paper-source.zip) · [Changes](editions/v2.0.2/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/clock-array-ramsey-readout/releases/tag/v2.0.2) · [Paper page](https://ernopirinen.com/research/clock-array-ramsey-readout/) · [Zenodo](https://doi.org/10.5281/zenodo.25127644)
 
 ## Research and earlier materials
 
